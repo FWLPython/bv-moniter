@@ -252844,3 +252844,9 @@
 [2026-12-31 21:50:56] Downloaded 5397 entries.
 [2026-12-31 21:50:56] Comparison done — ON: 0, OFF: 0
 [2026-12-31 21:50:56] No changes detected. No email sent.
+[2026-12-31 21:55:41] ── BV Monitor starting ──
+[2026-12-31 21:55:41] Finding download URL on gov.uk...
+[2026-12-31 21:55:42] Downloading: https://assets.publishing.service.gov.uk/media/6b3621bbbacb43d6dfd3dd32/UnclaimedEstatesList.csv
+[2026-12-31 21:55:43] Downloaded 5397 entries.
+[2026-12-31 21:55:43] Comparison done — ON: 0, OFF: 0
+[2026-12-31 21:55:43] No changes detected. No email sent.

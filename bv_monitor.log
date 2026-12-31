@@ -251956,3 +251956,9 @@
 [2026-12-31 09:40:58] Sending email...
 [2026-12-31 09:41:01] Email sent to admin@family-wise.co.uk,kirsty@family-wise.co.uk,case-support@family-wise.co.uk,cases@family-wise.co.uk,subcontractors@family-wise.co.uk via SMTP2GO (SSL 465)
 [2026-12-31 09:41:01] All done ✅
+[2026-12-31 09:46:04] ── BV Monitor starting ──
+[2026-12-31 09:46:04] Finding download URL on gov.uk...
+[2026-12-31 09:46:04] Downloading: https://assets.publishing.service.gov.uk/media/6b3621bbbacb43d6dfd3dd32/UnclaimedEstatesList.csv
+[2026-12-31 09:46:04] Downloaded 5397 entries.
+[2026-12-31 09:46:04] Comparison done — ON: 0, OFF: 0
+[2026-12-31 09:46:04] No changes detected. No email sent.
